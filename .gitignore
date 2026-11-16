@@ -1,0 +1,20 @@
+# Skompilowane pliki Javy
+*.class
+
+# Katalogi wynikowe
+out/
+target/
+
+# Pliki tymczasowe
+*.log
+*.tmp
+
+# Pliki systemowe Windows
+Thumbs.db
+.DS_Store
+
+# Ustawienia lokalne IntelliJ IDEA
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
