@@ -147,4 +147,28 @@ public class CarManager {
         return true;
     }
 
+    /**
+     * Usuwa samochód z listy na podstawie jego identyfikatora.
+     *
+     * @param id identyfikator samochodu przeznaczonego do usunięcia
+     * @return true, jeśli samochód został usunięty, w przeciwnym razie false
+     */
+    public boolean deleteCar(UUID id) {
+
+        // Sprawdzamy, czy przekazany identyfikator nie jest pusty.
+        if (id == null) {
+            return false;
+        }
+
+        // Wyszukujemy samochód na podstawie UUID.
+        Car car = findCarById(id);
+
+        // Sprawdzamy, czy samochód istnieje.
+        if (car == null) {
+            return false;
+        }
+
+        // Usuwamy samochód z listy.
+        return cars.remove(car);
+    }
 }
